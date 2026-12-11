@@ -1,42 +1,39 @@
-# sv
+<h1>LinkUp</h1>
+A web app for finding people to do activities with. Browse activities by swiping cards, join the ones you like, create your own and chat with other participants.
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+<h3>Tech stack</h3>
+SvelteKit (Svelte 5), TypeScript, MySQL, Vitest
 
-## Creating a project
+<h3>Features</h3>
+<ul>
+  <li>
+  Swipe through activity cards to join or skip
+  </li>
+  <li>
+  Filter activities by category, location, gender and date
+  </li>
+  <li>
+  Create, edit and delete your own activities
+  </li>
+  <li>
+  Private and group messages
+  </li>
+  <li>
+  Friends list and user profiles
+  </li>
+  <li>
+  Reminder when an activity you joined starts tomorrow
+  </li>
+  <li>
+  Registration, login and session-based auth
+  </li>
+</ul>
 
-If you're seeing this, you've probably already done this step. Congrats!
+<img width="2519" height="1350" alt="image" src="https://github.com/user-attachments/assets/3c2a6faa-5ee8-4329-994f-1dd76b803dec" />
 
-```sh
-# create a new project
-npx sv create my-app
-```
+<img width="2521" height="1348" alt="image" src="https://github.com/user-attachments/assets/47e3e9b6-b39e-428f-b317-00fb962e4de8" />
 
-To recreate this project with the same configuration:
+<img width="2520" height="1352" alt="image" src="https://github.com/user-attachments/assets/6865ff32-c9f5-4706-810a-c0735df52011" />
 
-```sh
-# recreate this project
-npx sv@0.12.4 create --template minimal --types ts --install npm .
-```
+<img width="2488" height="1332" alt="image" src="https://github.com/user-attachments/assets/773e1e92-ab29-4dd8-822a-20b76d980e06" />
 
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
